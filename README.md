@@ -124,7 +124,12 @@
   </picture>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=trueWangSyutung&hide_border=true&locale=cn" alt="streak"/>
+  <img src="https://img.shields.io/github/followers/trueWangSyutung?label=Followers&logo=github&style=flat-square" alt="followers"/>
+  <img src="https://img.shields.io/github/stars/trueWangSyutung?affiliations=%3F&logo=github&style=flat-square&label=Stars" alt="stars"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FtrueWangSyutung&query=%24.public_repos&label=%E5%85%AC%E5%BC%80%E4%BB%93%E5%BA%93&logo=github&style=flat-square" alt="repos"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=trueWangSyutung&hide_border=true" alt="streak"/>
 </p>
 
 ---
